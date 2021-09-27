@@ -2,6 +2,8 @@
 
 ## The list of commands ran in the video
 
+
+
 - vim website to download vim for windows: https://www.vim.org/download.php
 - **0:33** `sudo apt-get install vim` : installation of vim on Linux systems.
 - **0:51** `brew install vim` : installation of vim on mac-os.

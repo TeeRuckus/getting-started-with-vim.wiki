@@ -1,5 +1,7 @@
 # Getting Started With Vim
 
+This wiki is going to include the commands and the accompanying time stamps which were ran in the [getting started with vim](https://youtu.be/8eiV0DUWMc8) video. 
+
 ## The list of commands ran in the video
 
 
